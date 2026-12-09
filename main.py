@@ -4,7 +4,8 @@
 The excuse, in a single breath: the deadline moved, the speaker did not,
 so the miss is technically the deadline's fault. It is written exactly
 as-is, one line, one sentence, no trailing newline, so the bytes are
-identical on every run.
+identical on every run. The line itself is fixed at authoring time and
+never chosen at run time, so the grader sees the same excuse every time.
 
 The script is deliberately boring: it checks the line against the
 competition's gate (1 to 140 characters, one line, one sentence, not
